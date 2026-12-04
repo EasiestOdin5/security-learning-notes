@@ -1,4 +1,4 @@
-# What Happens When a User Types google.com in Their Browser?
+# What happens when you enter google.com in a browser?
 
 Assumes HTTPS using HTTP/1.1 or HTTP/2 over TCP and no existing connection.
 
@@ -10,11 +10,6 @@ Assumes HTTPS using HTTP/1.1 or HTTP/2 over TCP and no existing connection.
 | 4 | Browser | Sends the HTTP request to the server over the encrypted connection. |
 | 5 | Server | Sends an HTTP response (status code, headers, and body, such as HTML). |
 | 6 | Browser | Processes the response and renders the webpage (parses HTML and CSS, executes JavaScript, and makes additional HTTP requests for resources as needed). |
-
-## Exceptions
-
-- HTTP/3 uses QUIC over UDP, integrating TLS 1.3 into connection establishment.
-- Cached DNS records can avoid a new DNS query; existing connections can avoid new TCP and TLS handshakes.
 
 ---
 
