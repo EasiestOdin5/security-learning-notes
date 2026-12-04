@@ -4,9 +4,11 @@ Assumes conventional DNS resolution for `google.com` and no cached DNS records.
 
 | Step | Actor | Action |
 | :---: | --- | --- |
+| | | **Local DNS resolution** |
 | 1 | Browser | Checks its local DNS cache. |
 | 2 | OS | Checks its local DNS cache and hosts file. |
 | 3 | OS | Sends a DNS query to the configured DNS server (e.g., Preferred/Alternate DNS server in Windows). |
+| | | **DNS Resolver (e.g., 8.8.8.8) handles resolution while the OS waits for the result.** |
 | 4 | DNS Resolver | Queries a root DNS server to locate the `.com` TLD DNS servers. |
 | 5 | Root DNS Server | Returns a referral to the `.com` TLD DNS servers. |
 | 6 | DNS Resolver | Queries a `.com` TLD DNS server. |
@@ -14,6 +16,7 @@ Assumes conventional DNS resolution for `google.com` and no cached DNS records.
 | 8 | DNS Resolver | Queries an authoritative DNS server for `google.com`. |
 | 9 | Authoritative DNS Server | Returns the requested DNS records (e.g., A or AAAA records). |
 | 10 | DNS Resolver | Caches the DNS records and returns the result to the OS. |
+| | | **Local processing resumes.** |
 | 11 | OS | Returns the result to the browser and caches it if supported. |
 | 12 | Browser | Receives the resolved IP address. |
 
