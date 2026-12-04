@@ -23,4 +23,3 @@ Assumes HTTPS using HTTP/1.1 or HTTP/2 over TCP and no existing connection.
 | Date | Action | Description |
 | --- | --- | --- |
 | 2026-12-04 | Created | Original browser web request review notes. |
-| 2026-12-04 | Updated | Expanded the six-step HTTPS browser flow and added exceptions. |
