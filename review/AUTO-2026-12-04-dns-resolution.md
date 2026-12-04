@@ -17,8 +17,8 @@ Assumes conventional DNS resolution for `google.com` and no cached DNS records.
 | 9 | Authoritative DNS Server | Returns the requested DNS records (e.g., A or AAAA records). |
 | 10 | DNS Resolver | Caches the DNS records and returns the result to the OS. |
 | | | **Local processing resumes.** |
-| 11 | OS | Returns the result to the browser and caches it if supported. |
-| 12 | Browser | Receives the resolved IP address. |
+| 11 | OS | Receives the DNS result and optionally caches it. |
+| 12 | OS | Returns the DNS result to the browser, which may also cache it. |
 
 ---
 
