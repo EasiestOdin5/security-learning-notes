@@ -13,7 +13,7 @@ Priorities are specific to the Meta Security Detection Engineer, Insider Trust s
 | 7 | [JWT](https://www.jwt.io/introduction#what-is-json-web-token) | High | 95% |
 | 8 | [SSO](https://www.cloudflare.com/learning/access-management/what-is-sso/) | High | 95% |
 | 9 | [RBAC](https://www.cloudflare.com/learning/access-management/role-based-access-control-rbac/) | Medium | 85% |
-| 10 | [Least Privilege](https://www.cloudflare.com/learning/access-management/principle-of-least-privilege/) | High | Not assessed |
+| 10 | [Least Privilege](https://www.cloudflare.com/learning/access-management/principle-of-least-privilege/) | High | 95% |
 | 11 | [Zero Trust](https://www.cloudflare.com/learning/security/glossary/what-is-zero-trust/) | Medium | 40% |
 | 12 | [Cloud IAM Best Practices](https://docs.aws.amazon.com/IAM/latest/UserGuide/best-practices.html) | High | 60% |
 | 13 | [Secrets Management](https://cheatsheetseries.owasp.org/cheatsheets/Secrets_Management_Cheat_Sheet.html) | Medium | Not assessed |
