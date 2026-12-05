@@ -8,11 +8,11 @@ Assumes a server-side web application using the authorization code flow.
 | :---: | --- | --- | --- |
 | 1 | User | Accesses the App. | Common |
 | 2 | User | Clicks "Sign in with Google." | Common |
-| 3 | App | Redirects the user's browser to Google (includes the `openid` scope for OIDC). | OAuth 2.0 + OIDC (`openid` scope) |
+| 🔴 3 | App | Redirects the user's browser to Google (includes the `openid` scope for OIDC). | OAuth 2.0 + OIDC (`openid` scope) |
 | 4 | User | Authenticates with Google. | Common |
 | 5 | Google | Redirects the browser back to the App with an authorization code. | OAuth 2.0 |
 | 6 | App | Exchanges the authorization code directly with Google for tokens. | OAuth 2.0 |
-| 7 | Google | Returns an access token (typically opaque) and an ID token (JWT). | OAuth 2.0 + **OIDC** |
+| 🔴 7 | Google | Returns an access token (typically opaque) and an ID token (JWT). | OAuth 2.0 + **OIDC** |
 | 🔴 | App | Validates the ID token and identifies the user. | **OIDC** |
 | 🔴 | App | Creates an authenticated session for the user (e.g., session cookie or JWT). | Session management |
 
