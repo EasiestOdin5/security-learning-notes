@@ -10,7 +10,7 @@ Priorities are specific to the Meta Security Detection Engineer, Insider Trust s
 | 4 | [Session Management](https://cheatsheetseries.owasp.org/cheatsheets/Session_Management_Cheat_Sheet.html) | High | 55% |
 | 5 | [OAuth 2.0](https://auth0.com/intro-to-iam/what-is-oauth-2) | High | 65% |
 | 6 | [OpenID Connect](https://auth0.com/docs/authenticate/protocols/openid-connect-protocol) | High | 90% |
-| 7 | [JWT](https://www.jwt.io/introduction#what-is-json-web-token) | High | 50% |
+| 7 | [JWT](https://www.jwt.io/introduction#what-is-json-web-token) | High | 95% |
 | 8 | [SSO](https://www.cloudflare.com/learning/access-management/what-is-sso/) | High | 95% |
 | 9 | [RBAC](https://www.cloudflare.com/learning/access-management/role-based-access-control-rbac/) | Medium | 85% |
 | 10 | [Least Privilege](https://www.cloudflare.com/learning/access-management/principle-of-least-privilege/) | High | Not assessed |
