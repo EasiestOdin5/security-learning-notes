@@ -9,6 +9,10 @@ Review target: Security Detection Engineer screening. For each concept, explain 
 - [ ] **Partitioning:** Divide data or workloads into subsets.
 - [ ] **Sharding:** Distribute data partitions across storage nodes.
 
+## Data collection
+- [ ] **Push-based collection:** Sources send events continuously or in batches; reduces polling overhead but requires delivery and buffering controls.
+- [ ] **Polling (pull-based collection):** Collectors periodically request new events, tracking checkpoints to avoid gaps and duplicates; interval and API limits affect latency.
+
 ## Data processing
 - [ ] **Streaming:** Process events continuously as they arrive.
 - [ ] **Batching:** Process accumulated events together.
