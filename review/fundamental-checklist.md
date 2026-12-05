@@ -27,7 +27,7 @@ Priorities are specific to the Meta Security Detection Engineer, Insider Trust s
 | 21 | [CORS](https://portswigger.net/web-security/cors) | Low | Not assessed |
 | 22 | [Supply Chain Attacks](https://www.cloudflare.com/learning/security/what-is-a-supply-chain-attack/) | Low | Not assessed |
 | 23 | [Prompt Injection](https://genai.owasp.org/llmrisk/llm01-prompt-injection/) | Medium | Not assessed |
-| 24 | [Threat Modeling](https://lnkd.in/eedvg9hQ) | High | Not assessed |
+| 24 | [Threat Modeling](https://community.owasp.org/Threat_Modeling) | High | Not assessed |
 | 25 | [Man-in-the-Middle Attacks](https://www.fortinet.com/uk/resources/cyberglossary/man-in-the-middle-attack) | Medium | 75% (provisional) |
 
 ## Recommended Remaining Study Order
