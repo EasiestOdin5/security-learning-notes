@@ -38,6 +38,13 @@ Review target: Security Detection Engineer screening. For each concept, explain 
 - [ ] **Consistency:** Define what readers can observe after writes, including across replicas.
 - [ ] **Durability:** Preserve acknowledged data despite failures within the system's guarantees.
 
+## OpenSearch architecture
+- [ ] **Cluster:** A group of OpenSearch nodes working together as one logical system.
+- [ ] **Node:** An individual OpenSearch instance within a cluster.
+- [ ] **Shard:** A portion of an index that can be distributed across nodes.
+
+Example: Add data nodes to the same OpenSearch cluster to increase capacity. OpenSearch can distribute shards and indexing/search workloads across those nodes. The ingestion pipeline still communicates with one logical cluster.
+
 ## Related concept discussed
 - [ ] **Latency budgeting:** Allocate the end-to-end latency target across pipeline stages, including queueing, processing and delivery, with headroom for peak load.
 
