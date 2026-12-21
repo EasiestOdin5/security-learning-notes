@@ -27,3 +27,4 @@ Assumes conventional DNS resolution for `google.com` and no cached DNS records.
 | Date | Action | Description |
 | --- | --- | --- |
 | 2026-12-04 | Created | Original DNS resolution review notes. |
+| 2026-12-21 | Reviewed | Reviewed the DNS resolution notes. |
